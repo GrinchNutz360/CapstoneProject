@@ -48,6 +48,8 @@ public class SpotNavigator : MonoBehaviour
     Spot current;
     bool busy;      // a transition is playing
     bool frozen;    // an event has taken over
+    public bool IsFrozen => frozen;
+    public bool IsBusy => busy;
 
     void Awake()
     {
