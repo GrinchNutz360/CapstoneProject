@@ -136,11 +136,13 @@ public class TutorialDirector : MonoBehaviour
 
     IEnumerator Stage3_Package()
     {  // 3. Student
+        nav.SetFlag("noAmbience");
         nav.Freeze();
         yield return PlayClip(studentScare);
         yield return Say("student_package");
         nav.PlayThenGoTo(null, "Desk");
         nav.Unfreeze();
+        nav.SetFlag("noAmbience", false);
 
         // 3b. Package
         forcedCam = packageCamId; forcedClip = packageInterrupted;
