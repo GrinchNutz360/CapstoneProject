@@ -28,6 +28,10 @@ public class HomeworkSystem : MonoBehaviour
 
     void Start() => homeworkPanel.SetActive(false);
 
+    [Header("Money")]
+    public Money money;
+    public int pay = 700;
+
     // The homework icon on the desktop calls this
     public void Open()
     {
@@ -86,6 +90,7 @@ public class HomeworkSystem : MonoBehaviour
         typed = 0;
         mistakes = 0;                    // optional: fresh mistake count per assignment
         director.NotifyChallengeDone();
+        if (money != null) money.Add(pay, "Freelance work");
 
         yield return new WaitForSeconds(nextDelay);
 

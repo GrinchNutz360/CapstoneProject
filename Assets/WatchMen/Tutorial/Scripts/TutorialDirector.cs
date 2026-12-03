@@ -55,6 +55,12 @@ public class TutorialDirector : MonoBehaviour
     bool runWindowOpen, ran;
     bool qteActive; float qteMeter;
 
+    public AudioSource chaseMusic;   // the same source your spot events play
+
+    [Header("Money")]
+    public Money money;
+    public int payment = 50;
+
 
     // ---------- hooks other scripts call ----------
     public void NotifyCameraOpened(string camId) { currentCam = camId; PlayFeed(camId); }
@@ -183,13 +189,18 @@ public class TutorialDirector : MonoBehaviour
     }
 
     IEnumerator Stage4_Delivery()
-    { // 4. delivery
+    {
         yield return WaitForSpot("Desk");
-        yield return Say("package_where");       // "Where does this go? Check the sticker (Tab)"
+        yield return Say("package_where");
         yield return WaitFlag("cardChecked", "card_hint", 15f);
-        yield return Say("package_elevator");    // "11th floor, take the elevator"
-        yield return WaitFlag("packageDelivered", "deliver_hint", 25f);
-        yield return WaitForSpot("ElevatorFloor11");
+        yield return Say("package_elevator");
+
+        yield return WaitFlag("deliveryStarted", "deliver_hint", 25f);
+        while (nav.IsBusy) yield return null;            // let the delivery clip finish
+
+        nav.SetFlag("packageGrabbed", false);            // door 5 locks again
+        nav.SetFlag("packageDelivered");
+        money.Add(payment, "Delivered package");
         yield return Say("delivery_paid");
     }
 
@@ -213,13 +224,15 @@ public class TutorialDirector : MonoBehaviour
         while (!nav.HasFlag("ranUp") && t < runWindow) { t += Time.deltaTime; yield return null; }
         runPrompt.SetActive(false);
 
-        if (!nav.HasFlag("ranUp")) { yield return Die(dontRunDeath, "death_stairs"); dead = true;  yield break; }
+        if (!nav.HasFlag("ranUp"))
+        {StartCoroutine(FadeOutAudio(chaseMusic, 1.5f)); yield return Die(dontRunDeath, "death_stairs"); dead = true;  yield break; }
 
 
         yield return WaitForSpot("DoorHold");   // RunUpStairs finished, door loop is playing
         nav.Freeze();
         bool held = false;
         yield return DoorQte(r => held = r);
+        StartCoroutine(FadeOutAudio(chaseMusic, 1.5f));
         if (!held) { yield return Die(null, "death_door"); dead = true; yield break; }
     }
 
@@ -344,5 +357,19 @@ public class TutorialDirector : MonoBehaviour
         var l = Find(key);
         deathText.text = l != null ? l.subtitle : "You died.";
         deathPanel.SetActive(true);
+    }
+
+    IEnumerator FadeOutAudio(AudioSource s, float time)
+    {
+        if (s == null) yield break;
+        float start = s.volume, t = 0f;
+        while (t < time)
+        {
+            t += Time.deltaTime;
+            s.volume = Mathf.Lerp(start, 0f, t / time);
+            yield return null;
+        }
+        s.Stop();
+        s.volume = start;            // restore, so it plays at full level next time
     }
 }
