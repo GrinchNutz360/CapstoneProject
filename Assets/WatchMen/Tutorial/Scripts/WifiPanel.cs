@@ -1,15 +1,13 @@
 using UnityEngine;
-using UnityEngine.Events;
 
 public class WifiPanel : MonoBehaviour
 {
     public SpotNavigator nav;
     public GameObject panel;           // WifiPanelRoot
-    public GameObject tunerRoot;       // has the WifiTuner script
+    public GameObject tunerRoot;       // has the WifiBreaker script
     public GameObject okScreen;        // your OkText object
     public AudioSource voice;          // optional
     public AudioClip workingFineLine;  // optional
-    public UnityEvent onFixed;
 
     void Start() => panel.SetActive(false);
 
@@ -26,12 +24,4 @@ public class WifiPanel : MonoBehaviour
 
     // WifiDoor spot > On Leave
     public void Hide() => panel.SetActive(false);
-
-    // WifiTuner calls this when you connect
-    public void Complete()
-    {
-        nav.SetFlag("wifiBroken", false);
-        nav.SetFlag("wifiFixed");
-        onFixed.Invoke();     // scary sounds go here
-    }
 }

@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 0a52015ba08956f47b774bbe5902a6c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7274049600449313387
+    second: BlackStroke_0
+  - first:
+      213: -7175269055371767862
+    second: BlackStroke_1
+  - first:
+      213: -3468198049463099720
+    second: BlackStroke_2
+  - first:
+      213: -3690918901234687312
+    second: BlackStroke_3
+  - first:
+      213: -7003633306512445190
+    second: BlackStroke_4
+  - first:
+      213: 6139029998189614321
+    second: BlackStroke_5
+  - first:
+      213: -5515828811673304297
+    second: BlackStroke_6
+  - first:
+      213: -577805041550735153
+    second: BlackStroke_7
+  - first:
+      213: -8818792602170380462
+    second: BlackStroke_8
+  - first:
+      213: -1007184010368975983
+    second: BlackStroke_9
+  - first:
+      213: -5503904953900157321
+    second: BlackStroke_10
+  - first:
+      213: -3628902667513952345
+    second: BlackStroke_11
+  - first:
+      213: -102260541828726041
+    second: BlackStroke_12
+  - first:
+      213: 7901618451269409852
+    second: BlackStroke_13
+  - first:
+      213: 455842023642498570
+    second: BlackStroke_14
+  - first:
+      213: -2953801786841588008
+    second: BlackStroke_15
+  - first:
+      213: -8914862182897870552
+    second: BlackStroke_16
+  - first:
+      213: 805810302820717246
+    second: BlackStroke_17
+  - first:
+      213: -5538952727311044396
+    second: BlackStroke_18
+  - first:
+      213: -3859349025634617512
+    second: BlackStroke_19
+  - first:
+      213: 4435141153345381781
+    second: BlackStroke_20
+  - first:
+      213: 4829771808413956131
+    second: BlackStroke_21
+  - first:
+      213: 8603512162984144040
+    second: BlackStroke_22
+  - first:
+      213: -8225662841063558052
+    second: BlackStroke_23
+  - first:
+      213: -4086837559879732147
+    second: BlackStroke_24
+  - first:
+      213: -2723829216281421061
+    second: BlackStroke_25
+  - first:
+      213: 4060562085486564366
+    second: BlackStroke_26
+  - first:
+      213: -7901362668186800831
+    second: BlackStroke_27
+  - first:
+      213: -9172394327983486139
+    second: BlackStroke_28
+  - first:
+      213: 8246487928098829961
+    second: BlackStroke_29
+  - first:
+      213: -7850244768094026156
+    second: BlackStroke_30
+  - first:
+      213: -2625628554598982667
+    second: BlackStroke_31
+  - first:
+      213: -2214355704232197538
+    second: BlackStroke_32
+  - first:
+      213: 89619619859573004
+    second: BlackStroke_33
+  - first:
+      213: 6633231685894152504
+    second: BlackStroke_34
+  - first:
+      213: -7634227117648268315
+    second: BlackStroke_35
+  - first:
+      213: -597462934739228081
+    second: BlackStroke_36
+  - first:
+      213: -7249549570181841236
+    second: BlackStroke_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 38, y: 89, z: 35, w: 77}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlackStroke_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 355
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a7a51729d92f460800000000000000
+      internalID: 7274049600449313387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_1
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 0
+        width: 501
+        height: 361
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf86b27fc25c6c90800000000000000
+      internalID: -7175269055371767862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_2
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 356
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be9c03df3c7edfc0800000000000000
+      internalID: -3468198049463099720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 356
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2a12d80d837ccc0800000000000000
+      internalID: -3690918901234687312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_4
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 356
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af03b345d981ece90800000000000000
+      internalID: -7003633306512445190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_5
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 356
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f41f83e147323550800000000000000
+      internalID: 6139029998189614321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_6
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 356
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713095e7be6d373b0800000000000000
+      internalID: -5515828811673304297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_7
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 356
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc840f440693bf7f0800000000000000
+      internalID: -577805041550735153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_8
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 356
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25faacf2ada5d9580800000000000000
+      internalID: -8818792602170380462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_9
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 355
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bf0869a73c502f0800000000000000
+      internalID: -1007184010368975983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_10
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 355
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776b449fa933e93b0800000000000000
+      internalID: -5503904953900157321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_11
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 356
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a70d5a204c83adc0800000000000000
+      internalID: -3628902667513952345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_12
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 356
+        width: 8
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e282c93492b49ef0800000000000000
+      internalID: -102260541828726041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_13
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 356
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cd59aed1038ad60800000000000000
+      internalID: 7901618451269409852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 340
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0608e4c7e9735600800000000000000
+      internalID: 455842023642498570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 323
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de946ebcecf107d0800000000000000
+      internalID: -2953801786841588008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 316
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8291fced31c084480800000000000000
+      internalID: -8914862182897870552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 269
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb29af77330de2b00800000000000000
+      internalID: 805810302820717246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_18
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 275
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d0b1f457dfa123b0800000000000000
+      internalID: -5538952727311044396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 258
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8577cc64286d07ac0800000000000000
+      internalID: -3859349025634617512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 238
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5952edd6169cc8d30800000000000000
+      internalID: 4435141153345381781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_21
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 227
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 328b5badedbc60340800000000000000
+      internalID: 4829771808413956131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 217
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac2c679ab0d56770800000000000000
+      internalID: 8603512162984144040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_23
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 214
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54b64c3a3398dd80800000000000000
+      internalID: -8225662841063558052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 204
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44f4ac64e2a847c0800000000000000
+      internalID: -4086837559879732147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 189
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa17be52c3033ad0800000000000000
+      internalID: -2723829216281421061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 177
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0498d5f3b30a5830800000000000000
+      internalID: 4060562085486564366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 135
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d61393488b85290800000000000000
+      internalID: -7901362668186800831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 98
+        width: 9
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b8cb4c4fb15b080800000000000000
+      internalID: -9172394327983486139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 80
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986b0ee2419617270800000000000000
+      internalID: 8246487928098829961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 67
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45603edc9f35e0390800000000000000
+      internalID: -7850244768094026156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb5103adb4ef8bd0800000000000000
+      internalID: -2625628554598982667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5241ea18370541e0800000000000000
+      internalID: -2214355704232197538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09a2a6c1946e3100800000000000000
+      internalID: 89619619859573004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_34
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 1
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831269ee219fd0c50800000000000000
+      internalID: 6633231685894152504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_35
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 2
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3bbe562e6cd0690800000000000000
+      internalID: -7634227117648268315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_36
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ae76850a265b7f0800000000000000
+      internalID: -597462934739228081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlackStroke_37
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 1
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caeb9bf531d646b90800000000000000
+      internalID: -7249549570181841236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlackStroke_0: 7274049600449313387
+      BlackStroke_1: -7175269055371767862
+      BlackStroke_10: -5503904953900157321
+      BlackStroke_11: -3628902667513952345
+      BlackStroke_12: -102260541828726041
+      BlackStroke_13: 7901618451269409852
+      BlackStroke_14: 455842023642498570
+      BlackStroke_15: -2953801786841588008
+      BlackStroke_16: -8914862182897870552
+      BlackStroke_17: 805810302820717246
+      BlackStroke_18: -5538952727311044396
+      BlackStroke_19: -3859349025634617512
+      BlackStroke_2: -3468198049463099720
+      BlackStroke_20: 4435141153345381781
+      BlackStroke_21: 4829771808413956131
+      BlackStroke_22: 8603512162984144040
+      BlackStroke_23: -8225662841063558052
+      BlackStroke_24: -4086837559879732147
+      BlackStroke_25: -2723829216281421061
+      BlackStroke_26: 4060562085486564366
+      BlackStroke_27: -7901362668186800831
+      BlackStroke_28: -9172394327983486139
+      BlackStroke_29: 8246487928098829961
+      BlackStroke_3: -3690918901234687312
+      BlackStroke_30: -7850244768094026156
+      BlackStroke_31: -2625628554598982667
+      BlackStroke_32: -2214355704232197538
+      BlackStroke_33: 89619619859573004
+      BlackStroke_34: 6633231685894152504
+      BlackStroke_35: -7634227117648268315
+      BlackStroke_36: -597462934739228081
+      BlackStroke_37: -7249549570181841236
+      BlackStroke_4: -7003633306512445190
+      BlackStroke_5: 6139029998189614321
+      BlackStroke_6: -5515828811673304297
+      BlackStroke_7: -577805041550735153
+      BlackStroke_8: -8818792602170380462
+      BlackStroke_9: -1007184010368975983
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
