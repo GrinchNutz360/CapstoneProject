@@ -8,6 +8,7 @@ using UnityEngine.Video;
 
 public class SpotNavigator : MonoBehaviour
 {
+    public enum CursorType { Default, Left, Right, Up, Down, Forward, Back, Interact }
     [Serializable]
     public class Exit
     {
@@ -22,6 +23,7 @@ public class SpotNavigator : MonoBehaviour
         public string overrideToSpot;
         public UnityEvent onUsed;
         public bool overrideFade;
+        public CursorType cursor = CursorType.Interact;
     }
 
     [Serializable]
@@ -60,7 +62,10 @@ public class SpotNavigator : MonoBehaviour
             {
                 var e = exit; // capture for the lambda
                 if (e.button != null)
+                {
                     e.button.onClick.AddListener(() => OnExitClicked(e));
+                    cursorLookup[e.button] = e.cursor;
+                }
             }
         }
         HideAllButtons();
@@ -168,4 +173,8 @@ public class SpotNavigator : MonoBehaviour
             foreach (var e in s.exits)
                 if (e.button != null) e.button.gameObject.SetActive(false);
     }
+
+    readonly Dictionary<Button, CursorType> cursorLookup = new Dictionary<Button, CursorType>();
+
+    public bool TryGetCursor(Button b, out CursorType type) => cursorLookup.TryGetValue(b, out type);
 }

@@ -2779,8 +2779,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000030518, y: -1.489}
-  m_SizeDelta: {x: 994.3, y: 1046.614}
+  m_AnchoredPosition: {x: 0.22434998, y: 128.32}
+  m_SizeDelta: {x: 1945.9, y: 808.71}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &375126567
 MonoBehaviour:
@@ -7102,8 +7102,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -565, y: 0.76909}
-  m_SizeDelta: {x: 815.483, y: 1045.1}
+  m_AnchoredPosition: {x: -18.1288, y: -445.47995}
+  m_SizeDelta: {x: 1260.6027, y: 152.6}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &762535036
 MonoBehaviour:
@@ -8011,7 +8011,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0.0000095367, y: 130.41}
-  m_SizeDelta: {x: 994.3, y: 785.8165}
+  m_SizeDelta: {x: 565.7328, y: 623.2374}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &925878741
 MonoBehaviour:
@@ -9887,6 +9887,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 1
     - label: EnterComputer
       button: {fileID: 2117679221}
       transition: {fileID: 32900000, guid: 4a18477cb4ca7c64ab431d91b0607a30, type: 3}
@@ -9902,6 +9903,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: Hide
       button: {fileID: 1347243911}
       transition: {fileID: 32900000, guid: ee94f552acec83a4aa01299a8dc940dd, type: 3}
@@ -9917,6 +9919,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 6
   - id: LeftOfDesk
     idleLoop: {fileID: 0}
     idleStill: {fileID: 0}
@@ -9942,6 +9945,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 1
     - label: TurnBack
       button: {fileID: 1300907677}
       transition: {fileID: 32900000, guid: e23a1cfab7c4fed45b02b245a80eb8cd, type: 3}
@@ -9957,6 +9961,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 2
   - id: Hallway
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: bc7008b061033d44291e5705a2b4cad3, type: 3}
@@ -10006,6 +10011,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: LookBackAtDesk
       button: {fileID: 1342338503}
       transition: {fileID: 0}
@@ -10021,6 +10027,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 6
     - label: GoToElevator
       button: {fileID: 1020815732}
       transition: {fileID: 32900000, guid: 7c4fb0e987952ab49a18de892a115aec, type: 3}
@@ -10036,6 +10043,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 1
   - id: StairsDoor
     idleLoop: {fileID: 0}
     idleStill: {fileID: 0}
@@ -10061,6 +10069,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: WalkBack
       button: {fileID: 1251617847}
       transition: {fileID: 32900000, guid: b5eff8c22415a9241a0f0d745d9ee509, type: 3}
@@ -10076,6 +10085,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 6
   - id: MiddleStairs
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: ba08e5e0fd1159e47a51ca21a8fba105, type: 3}
@@ -10125,6 +10135,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: WalkUpStairs
       button: {fileID: 1369409927}
       transition: {fileID: 32900000, guid: ee506537c965db64ba1b851ad2ea228f, type: 3}
@@ -10140,6 +10151,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
   - id: HallwayFacingBack
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 0deb17151fe743947bdad5708de7c18d, type: 3}
@@ -10189,6 +10201,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: WalkBackDownstairs
       button: {fileID: 666147486}
       transition: {fileID: 32900000, guid: d48afa87da0953f47a7ef9298048b7c9, type: 3}
@@ -10204,6 +10217,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 2
   - id: LookingAtDesk
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: f402476bc3f8a174b8e72c83755d8eaf, type: 3}
@@ -10229,6 +10243,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: HallWay
       button: {fileID: 762535036}
       transition: {fileID: 0}
@@ -10244,6 +10259,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 6
   - id: UnderDesk
     idleLoop: {fileID: 32900000, guid: eeca412467e08504a90f0a562c24d48d, type: 3}
     idleStill: {fileID: 0}
@@ -10317,6 +10333,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
   - id: Computer
     idleLoop: {fileID: 0}
     idleStill: {fileID: 0}
@@ -10366,6 +10383,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: EnterCamera
       button: {fileID: 1663809984}
       transition: {fileID: 0}
@@ -10381,6 +10399,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
   - id: WifiHall
     idleLoop: {fileID: 0}
     idleStill: {fileID: 0}
@@ -10406,6 +10425,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: BackToStairs
       button: {fileID: 1692251319}
       transition: {fileID: 0}
@@ -10421,6 +10441,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 2
   - id: CamGate
     idleLoop: {fileID: 32900000, guid: 00fa67a036e71774a81f49e3fac02663, type: 3}
     idleStill: {fileID: 0}
@@ -10470,6 +10491,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ToCamera2Right
       button: {fileID: 2136685204}
       transition: {fileID: 0}
@@ -10485,6 +10507,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ExitCamera
       button: {fileID: 499927348}
       transition: {fileID: 0}
@@ -10500,6 +10523,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
   - id: CamFront
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 1d6430297e3a8474da5c077c1df41a0d, type: 3}
@@ -10549,6 +10573,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ToCamera3Right
       button: {fileID: 597306338}
       transition: {fileID: 0}
@@ -10564,6 +10589,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ExitCamera
       button: {fileID: 499927348}
       transition: {fileID: 0}
@@ -10579,6 +10605,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
   - id: CamHall
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 777f3ef7b9044d84d89f414425c5690a, type: 3}
@@ -10628,6 +10655,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ToCamera1Right
       button: {fileID: 695815988}
       transition: {fileID: 0}
@@ -10643,6 +10671,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: ExitCamera
       button: {fileID: 499927348}
       transition: {fileID: 0}
@@ -10658,6 +10687,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
   - id: WifiDoor
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 3c400df412cbe5541bc09f5f63350181, type: 3}
@@ -10707,6 +10737,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 6
   - id: DeskPackage
     idleLoop: {fileID: 0}
     idleStill: {fileID: 0}
@@ -10744,6 +10775,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       overrideFade: 0
+      cursor: 5
   - id: ElevatorFloor1
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 877378b126b3516488981fd5be4e8ecb, type: 3}
@@ -10769,6 +10801,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
     - label: LeaveElevator
       button: {fileID: 649691248}
       transition: {fileID: 32900000, guid: 1b8000e16733f414aad00597879bf87d, type: 3}
@@ -10784,6 +10817,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 1
   - id: ElevatorFloor11
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: a0b07defae5edfe41afc90ff9cf15816, type: 3}
@@ -10833,6 +10867,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 5
     - label: LookAtButtons
       button: {fileID: 1518668178}
       transition: {fileID: 0}
@@ -10848,6 +10883,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 2
   - id: Floor11
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: c4011d0d4f25f6e4e83037b2b4f1a937, type: 3}
@@ -10873,6 +10909,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 2
     - label: WalkToDoor5
       button: {fileID: 299516938}
       transition: {fileID: 32900000, guid: 5f137f57e09b9d34cab8ea4913c6992c, type: 3}
@@ -10900,6 +10937,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       overrideFade: 0
+      cursor: 5
   - id: ElevatorFloor11Buttons
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 877378b126b3516488981fd5be4e8ecb, type: 3}
@@ -10925,6 +10963,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 1
     - label: Floor1
       button: {fileID: 1402128747}
       transition: {fileID: 32900000, guid: 5bbf53bf6c185d44cac2f579368839b6, type: 3}
@@ -10940,6 +10979,7 @@ MonoBehaviour:
         m_PersistentCalls:
           m_Calls: []
       overrideFade: 0
+      cursor: 7
   - id: MiddleStairsKiller
     idleLoop: {fileID: 0}
     idleStill: {fileID: 2800000, guid: 8876b389aea484f4cba2a0d3a4e87d06, type: 3}
@@ -11025,6 +11065,7 @@ MonoBehaviour:
               m_BoolArgument: 0
             m_CallState: 2
       overrideFade: 0
+      cursor: 5
   - id: DoorHold
     idleLoop: {fileID: 32900000, guid: 6ee81a882af595149a537b2c9add0aad, type: 3}
     idleStill: {fileID: 0}
@@ -11262,8 +11303,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -783.2305, y: 0.012076}
-  m_SizeDelta: {x: 422.149, y: 1046.614}
+  m_AnchoredPosition: {x: 1.4381, y: -470.95}
+  m_SizeDelta: {x: 1299.7314, y: 123.443}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1251617847
 MonoBehaviour:
@@ -11388,9 +11429,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5f06d6fb15df5a4c971df4ad0c5b257, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HoverCursor
-  hoverCursor: {fileID: 2800000, guid: 4be0f2b555c01d34b992b2df16ca05eb, type: 3}
-  hotspot: {x: 16, y: 16}
-  normalCursor: {fileID: 0}
+  nav: {fileID: 1181051309}
+  cursors:
+  - type: 1
+    texture: {fileID: 2800000, guid: 2a3f8acc64c3a5d45bd6aae9e2967f31, type: 3}
+    hotspot: {x: 0, y: 0}
+  - type: 2
+    texture: {fileID: 2800000, guid: 7334514980588f24f99c4c76dcabdb04, type: 3}
+    hotspot: {x: 0, y: 0}
+  - type: 5
+    texture: {fileID: 2800000, guid: 8821013ca4c72794eb0a7e7448360b2a, type: 3}
+    hotspot: {x: 0, y: 0}
+  - type: 6
+    texture: {fileID: 2800000, guid: ff1b0615b9de7a544909f90a14316733, type: 3}
+    hotspot: {x: 0, y: 0}
+  - type: 7
+    texture: {fileID: 2800000, guid: 35e832ad98c8e0e468f4b10628ce44f2, type: 3}
+    hotspot: {x: 0, y: 0}
+  fallback: 7
+  normalCursor: {fileID: 2800000, guid: 4be0f2b555c01d34b992b2df16ca05eb, type: 3}
 --- !u!4 &1252992769
 Transform:
   m_ObjectHideFlags: 0
@@ -13185,8 +13242,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000045776, y: -523}
-  m_SizeDelta: {x: 961.771, y: 224.74}
+  m_AnchoredPosition: {x: 623.8821, y: -1.0415}
+  m_SizeDelta: {x: 698.635, y: 1754.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1420994077
 MonoBehaviour:
