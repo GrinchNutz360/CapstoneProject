@@ -689,7 +689,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -700.4238, y: -0.00018310547}
+  m_AnchoredPosition: {x: -700.4238, y: -0.00024414062}
   m_SizeDelta: {x: -1400.0533, y: -548.9966}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &107606119
@@ -5455,7 +5455,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.000061035156}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -444.8175, y: -187.9984}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &625996443
@@ -19250,39 +19250,45 @@ MonoBehaviour:
   lines:
   - key: call_01
     clip: {fileID: 0}
-    subtitle: 'Dean: Yo what is up dude!'
+    subtitle: 'Dean: Yo, wanna hang out?'
   - key: call_02
     clip: {fileID: 0}
-    subtitle: 'You: Same old same old... just filling in for the security gaurd.'
+    subtitle: "You: I can\u2019t. I\u2019m filling in for my school\u2019s security
+      guard, remember?\r\n"
   - key: call_homework
     clip: {fileID: 0}
-    subtitle: 'Dean: Oh yeah! Gross... got a computer to play? Maybe some freelance
-      projects to do?'
+    subtitle: "Dean: Boring! I guess be \u2018responsible\u2019 and make some money
+      with your freelance work. You can do that on the computer, right?"
   - key: homework_great
     clip: {fileID: 0}
-    subtitle: 'You: Alright I did one.'
+    subtitle: "You: Yeah, it\u2019s quite a checklist, and I can\u2019t leave until
+      they\u2019re done. I got one request done though."
   - key: check_camera
     clip: {fileID: 0}
-    subtitle: 'Dean: Sick... aren''t you trying to pay off that loan shark? Do you
-      have anything to keep yourself safe? Like camers?'
+    subtitle: "Dean: Dope\u2026 Speaking of money, how is paying off that loan shark
+      for school going? Can you check cameras or something to make sure his goon
+      doesn\u2019t\u2026 \u2018get\u2019 you?"
   - key: gate_flash_him
     clip: {fileID: 0}
-    subtitle: 'You: Oh crap he''s here!'
+    subtitle: "You: Yeah, I don\u2019t think he would send one though\u2026 I lied;
+      he\u2019s here."
   - key: gate_exit_computer
     clip: {fileID: 0}
-    subtitle: 'You: Hopefully he stays away.'
+    subtitle: "You: I want to call the cops, but he practically owns them. Guess
+      I\u2019m alone on this one. Anyway, I\u2019m going to grab a snack."
   - key: student_package
     clip: {fileID: 0}
-    subtitle: 'Dean: Looks like you should keep an eye out for a package'
+    subtitle: "Dean: I bet he\u2019d pay handsomely if you get his package for him."
   - key: check_packages
     clip: {fileID: 0}
-    subtitle: 'Dean: Will they be on the camera?'
+    subtitle: 'Dean: Think you could use the cameras to look for the delivery guy?'
   - key: package_flash
     clip: {fileID: 0}
-    subtitle: 'You: Yeah... OH he''s trying to grab it!'
+    subtitle: "You: Damnit he\u2019s back!"
   - key: package_great
     clip: {fileID: 0}
-    subtitle: 'You: Hold on I''m going to let him in.'
+    subtitle: "You: I just saved a man, I think. I\u2019m going to grab the package
+      now."
   - key: killer_grabbed
     clip: {fileID: 0}
     subtitle: 'Dean: Are... Are you going to grab it?'
@@ -19291,39 +19297,45 @@ MonoBehaviour:
     subtitle: 'You: It''d be rude not to.'
   - key: package_where
     clip: {fileID: 0}
-    subtitle: 'Dean: Where does the package go? Can you check the sticker with tab?'
+    subtitle: "Dean: What room does the student live in? What\u2019s the package
+      sticker say? (Tab)"
   - key: package_elevator
     clip: {fileID: 0}
-    subtitle: 'You: 11th floor, 5th door. I''ll take the elevator.'
+    subtitle: "You: 11th floor, 5th door. I guess I\u2019m taking the elevator."
   - key: delivery_paid
     clip: {fileID: 0}
-    subtitle: 'You: Oh cool he gave me a tip. Time to finish up my projects.'
+    subtitle: "You: Oh sweet, he did pay me! Alright, no more distractions; I\u2019m
+      finishing up the projects.\r\n"
   - key: wifi_out
     clip: {fileID: 0}
-    subtitle: 'You: Crap... The wifi is out. Ill go downstairs by the door at the
-      end of the hall.'
+    subtitle: "You: Oh come on! The WiFi? Guess I\u2019ll use the door at the end
+      of the hall to go downstairs.\r\n"
   - key: wifi_how
     clip: {fileID: 0}
-    subtitle: 'Dean: Does it look hard to do? Weird buttons and dials or something?'
+    subtitle: 'Dean: Does it look hard to do? Weird buttons and dials or something?
+
+'
   - key: wifi_fixed
     clip: {fileID: 0}
-    subtitle: 'You: Thank God it''s done. Im out of here.'
+    subtitle: "You: Thank God it's done. I\u2019m out of here."
   - key: nearly_died
     clip: {fileID: 0}
-    subtitle: 'You: Dude... I just nearly died!'
+    subtitle: "You: Dude... I think I nearly died\u2026"
   - key: hide_ask
     clip: {fileID: 0}
-    subtitle: 'Dean: I heard... you alright? Is there a place to hide if he comes
-      back? Like under your desk?'
+    subtitle: "Dean: That\u2019s what all that commotion was? How do you know he\u2019s
+      gone? Hide under the desk or something!"
   - key: hide_tutorial
     clip: {fileID: 0}
-    subtitle: 'You: I think I''ll just have to listen... I should be good though.'
+    subtitle: "You: I think he\u2019s gone. I guess I could come under here and listen
+      whenever I\u2019m unsure."
   - key: finish_homework
     clip: {fileID: 0}
-    subtitle: 'Dean: Well I guess just finish your projects... Stay safe dude...'
+    subtitle: "Dean: Well\u2026 Thank God you\u2019re alive. I\u2019ll stay on the
+      phone, but uh, come over when you\u2019re done!"
   - key: night_over
     clip: {fileID: 0}
-    subtitle: 'You: I did it... I''m going home.'
+    subtitle: "You: Thank God I\u2019m done. I\u2019m going home."
   flashOverlay: {fileID: 1799834460}
   blackOverlay: {fileID: 1666513455}
   flashPrompt: {fileID: 1085794828}
