@@ -26,6 +26,7 @@ public class TutorialDirector : MonoBehaviour
     public CanvasGroup blackOverlay;     // black
     public GameObject flashPrompt, runPrompt, qtePanel, deathPanel, endCard;
     public Slider qteBar;
+    public SkillCheckQte skillQte;
     public TMP_Text deathText;
 
     [Header("Cameras")]
@@ -231,7 +232,7 @@ public class TutorialDirector : MonoBehaviour
         yield return WaitForSpot("DoorHold");   // RunUpStairs finished, door loop is playing
         nav.Freeze();
         bool held = false;
-        yield return DoorQte(r => held = r);
+        yield return skillQte.Run(r => held = r);     // replaces: yield return DoorQte(r => held = r);
         StartCoroutine(FadeOutAudio(chaseMusic, 1.5f));
         if (!held) { yield return Die(null, "death_door"); dead = true; yield break; }
     }

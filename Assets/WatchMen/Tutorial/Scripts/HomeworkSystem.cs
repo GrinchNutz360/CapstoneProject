@@ -83,7 +83,7 @@ public class HomeworkSystem : MonoBehaviour
     {
         finishing = true;
         if (sfx && doneClip) sfx.PlayOneShot(doneClip);
-        codeText.text = "Assignment submitted.";
+        codeText.text = "Project submitted.";
         statusText.text = "COMPLETE";
 
         challengeIndex++;
@@ -115,11 +115,11 @@ public class HomeworkSystem : MonoBehaviour
 
     void Refresh()
     {
-        titleText.text = "HOMEWORK " + Mathf.Min(challengeIndex + 1, challenges.Length) + "/" + challenges.Length;
+        titleText.text = "PROJECT " + Mathf.Min(challengeIndex + 1, challenges.Length) + "/" + challenges.Length;
 
         if (challengeIndex >= challenges.Length)
         {
-            codeText.text = "All assignments submitted.";
+            codeText.text = "All projects submitted.";
             statusText.text = "";
             return;
         }
